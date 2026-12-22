@@ -2,12 +2,6 @@
 
 ###
 
-<div data-importer="stats" align="center">
-  <img src="https://streak-stats.demolab.com?user=xdpsoul&locale=en&mode=daily&theme=dracula&hide_border=false&border_radius=5" height="150" alt="streak graph"  />
-</div>
-
-###
-
 <img data-importer="image" align="right" height="112" src="https://cdn.discordapp.com/attachments/1336072388336550079/1584723893401292892/snow-leopard-mei-mei-wallpaper-v0-ijfb517wfh0i1_1.png?ex=6b2b10a2&is=6b29bf22&hm=dc667233ee327b7156862d5ca2f9b8903b2dda030ebe0ca0a7d01d8887c59590&"  />
 
 ###
